@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eee8ff">
+<title>Our Little Forever ✨</title>
+<style>
+:root{--ink:#342747;--muted:#766982;--lav:#eee8ff;--rose:#f8e5ef;--deep:#76558e;--cream:#fffaf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:linear-gradient(180deg,#f7f1ff,#fff8f5 55%,#f2eaff);overflow-x:hidden}
+nav{position:fixed;z-index:5;top:14px;left:50%;transform:translateX(-50%);width:min(92%,760px);display:flex;justify-content:center;gap:18px;flex-wrap:wrap;padding:12px 18px;border:1px solid #fff9;border-radius:30px;background:#ffffffc9;backdrop-filter:blur(14px);box-shadow:0 8px 30px #4c356014}
+nav a{font:12px Arial,sans-serif;letter-spacing:.04em;color:#5d4a6e;text-decoration:none}
+section{padding:100px 22px;max-width:1050px;margin:auto}.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding-top:125px;position:relative}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#b69acb;font-size:26px;animation:float 5s ease-in-out infinite}.hero:before{top:24%;left:12%}.hero:after{right:13%;bottom:22%;animation-delay:1.5s}
+@keyframes float{50%{transform:translateY(-18px) rotate(20deg)}}
+.eyebrow{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.25em;color:#9278a6}
+h1{font-size:clamp(48px,9vw,92px);font-weight:normal;line-height:.98;margin:20px 0;color:#5d426e}h1 em{color:#b77d9e;font-weight:normal}
+.lead{font-size:clamp(17px,2.5vw,21px);line-height:1.7;max-width:620px;margin:22px auto;color:var(--muted)}
+.cta{display:inline-block;margin-top:18px;padding:14px 25px;border-radius:30px;background:#76558e;color:white;text-decoration:none;font:13px Arial,sans-serif;letter-spacing:.04em;box-shadow:0 8px 24px #76558e40}
+.scroll{margin-top:70px;color:#9b88a7;font:11px Arial,sans-serif;letter-spacing:.18em}
+.intro{text-align:center;padding-top:70px;padding-bottom:35px}.intro h2,.closing h2{font-size:clamp(34px,6vw,52px);font-weight:normal;margin:12px 0}.intro p{color:var(--muted);line-height:1.7}
+.memory{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin:35px 0 85px}.memory:nth-of-type(even) .art{order:2}
+.art{min-height:340px;border-radius:26px;display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 18px 45px #4c35601a;background:#ddd}.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.art:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#1d172b99);z-index:1}.art small{position:absolute;bottom:20px;left:22px;color:#fff;font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;z-index:2}.photo-credit{position:absolute;right:12px;bottom:9px;z-index:3;color:#fff9;font:9px Arial,sans-serif;text-decoration:none}.photo-credit:hover{color:white}
+.art .symbol{font-size:100px;filter:drop-shadow(0 12px 12px #39204a20);z-index:1}
+.art small{position:absolute;bottom:20px;left:22px;color:#fff;font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;z-index:2}
+.kaaba{background:radial-gradient(ellipse at 50% 75%,#fff2d0 0 7%,transparent 8%),linear-gradient(155deg,#17162c,#4e4269 55%,#d6b9c9)}
+.coffee{background:radial-gradient(circle at 70% 20%,#fff9 0 2%,transparent 3%),linear-gradient(145deg,#c58e82,#f4d7c7 55%,#a77b82)}
+.drive{background:linear-gradient(180deg,#e9b9a8 0%,#f6d8b9 43%,#786b8e 44%,#3f3d5a 100%)}
+.beach{background:linear-gradient(180deg,#f4b78f,#d97879 55%,#53617a)}.fun{background:linear-gradient(180deg,#b8d2e7 0%,#f2d7c6 48%,#667b79 49%,#334b4d 100%);position:relative}
+.fun:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 0 38%,#718a83 38.2% 55%,transparent 55.2%),linear-gradient(35deg,transparent 0 42%,#435d5b 42.2% 65%,transparent 65.2%),linear-gradient(145deg,transparent 0 55%,#263f43 55.2% 76%,transparent 76.2%);opacity:.95}
+.fun:after{content:"";position:absolute;left:0;right:0;bottom:0;height:35%;background:linear-gradient(180deg,#617d79,#263f43);clip-path:polygon(0 35%,18% 0,36% 42%,55% 8%,74% 45%,88% 12%,100% 38%,100% 100%,0 100%);opacity:.9}
+.fun .symbol{font-size:82px;z-index:2}.fun small{z-index:3}
+.copy{padding:24px 25px}.number{font:11px Arial,sans-serif;letter-spacing:.2em;color:#a17ca9}.copy h3{font-size:clamp(29px,4vw,42px);font-weight:normal;margin:12px 0}.copy p{font-size:17px;line-height:1.8;color:var(--muted)}
+.quote{font-style:italic;color:#956b8c}
+.closing{text-align:center;padding-top:80px;padding-bottom:120px}.closing .note{max-width:680px;margin:25px auto;padding:35px 28px;background:#ffffffa8;border:1px solid #fff;border-radius:24px;box-shadow:0 14px 40px #4c356012;font-size:18px;line-height:1.9;color:#6e5a79}
+footer{text-align:center;padding:25px;color:#9a8ba4;font:11px Arial,sans-serif;letter-spacing:.1em}
+.heart{color:#c47c9d;display:inline-block;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.25)}}
+@media(max-width:700px){nav{gap:11px;padding:11px 13px}nav a{font-size:10px}.memory{grid-template-columns:1fr;gap:10px;margin-bottom:55px}.memory:nth-of-type(even) .art{order:0}.art{min-height:270px}.copy{padding:15px 8px}.hero:before{left:7%}.hero:after{right:7%}}
+
+.welcome{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;background:linear-gradient(145deg,#eee6ff 0%,#fff4f7 52%,#f4e8ff 100%);transition:opacity .9s ease,visibility .9s ease;overflow:hidden}
+.welcome.hide{opacity:0;visibility:hidden;pointer-events:none}
+.welcome-card{position:relative;z-index:2;width:min(92%,560px);padding:48px 28px;text-align:center;border:1px solid #fff;background:#ffffffc9;border-radius:30px;box-shadow:0 24px 70px #5e42651c;backdrop-filter:blur(10px)}
+.welcome-kicker{font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#987da8}
+.welcome-flower{font-size:54px;margin:17px 0 4px;animation:flowerSway 3s ease-in-out infinite}
+.welcome-card h2{font-size:clamp(42px,8vw,64px);font-weight:normal;color:#624775;margin:8px 0 12px}
+.welcome-card p{font-size:18px;line-height:1.7;color:#796985;margin:0 auto 24px;max-width:400px}
+.open-gift{border:0;border-radius:28px;padding:15px 24px;background:#76558e;color:white;font:13px Arial,sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 9px 24px #76558e40;transition:transform .2s,box-shadow .2s}
+.open-gift:hover{transform:translateY(-3px);box-shadow:0 13px 28px #76558e50}
+.welcome-sign{font:11px Arial,sans-serif;letter-spacing:.1em;color:#a28fae;margin-top:22px}
+.butterfly,.petal,.spark{position:absolute;pointer-events:none}
+.butterfly{font-size:34px;animation:butterflyFloat 8s ease-in-out infinite}
+.b1{top:16%;left:13%}.b2{right:12%;bottom:17%;animation-delay:-3s;font-size:27px}
+.petal{font-size:42px;color:#c99cbd;opacity:.6;animation:petalDrift 9s ease-in-out infinite}
+.p1{top:22%;right:20%}.p2{bottom:18%;left:18%;animation-delay:-4s}.p3{top:70%;right:8%;font-size:26px;animation-delay:-2s}
+.spark{font-size:27px;color:#b79acb;animation:sparkle 2.5s ease-in-out infinite}
+.s1{top:12%;left:48%}.s2{right:22%;top:55%;animation-delay:-1s}.s3{bottom:10%;left:48%;animation-delay:-1.7s}
+@keyframes butterflyFloat{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(18px,-24px) rotate(10deg)}}
+@keyframes petalDrift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(18deg)}}
+@keyframes sparkle{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.25)}}
+@keyframes flowerSway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@media(max-width:600px){.welcome-card{padding:40px 22px}.butterfly{font-size:27px}}
+
+
+/* A more intimate, letter-like promise section */
+.closing{position:relative;max-width:100%;padding:105px 22px 125px;overflow:hidden;background:radial-gradient(ellipse at 12% 22%,#e7d8f6 0,transparent 34%),radial-gradient(ellipse at 88% 78%,#f7dce9 0,transparent 36%),linear-gradient(145deg,#f7f0ff,#fff8fb 52%,#f1e9fb)}
+.closing:before,.closing:after{content:"✿";position:absolute;color:#c6a6c9;opacity:.38;font-size:68px;pointer-events:none}
+.closing:before{top:100px;left:5%;transform:rotate(-18deg)}.closing:after{right:5%;bottom:105px;transform:rotate(18deg)}
+.promise-heading{position:relative;z-index:1;margin-bottom:30px}
+.heading-flourish{color:#b58aaa;font-size:19px;letter-spacing:.3em;margin:14px 0 2px}
+.closing h2{font-size:clamp(37px,6.5vw,62px);line-height:1.08;color:#3f304c;margin:8px 0 12px}
+.promise-subtitle{font:12px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#a17e9e;margin:0}
+.closing .note{position:relative;z-index:1;max-width:780px;margin:32px auto;padding:clamp(30px,5vw,58px) clamp(24px,6vw,76px);background:linear-gradient(145deg,#fffefdF2,#fff9fdf2);border:1px solid #fff;outline:1px solid #eadced;outline-offset:7px;border-radius:28px;box-shadow:0 24px 65px #674b6d17;font-size:clamp(16px,2vw,19px);line-height:1.85;color:#706078;text-align:center}
+.closing .note p{margin:0 0 18px}
+.note-top{width:48px;height:48px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;background:#f4e7f2;color:#b47d9e;font-size:24px;box-shadow:0 4px 14px #a77b9e1c}
+.promise-opening{font-size:1.12em;color:#5f486e}
+.promise-highlight{font-size:1.1em;color:#76558e;font-weight:bold}
+.urdu-promise{font-style:italic;color:#9b6e8d}
+.note-divider{display:flex;align-items:center;gap:14px;max-width:250px;margin:25px auto;color:#bd93b0;font-size:13px}
+.note-divider:before,.note-divider:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#dfc9dc)}
+.note-divider:after{transform:rotate(180deg)}
+.promise-ending{font-size:1.05em;color:#654c73;margin-top:26px!important}
+.heart-seal{width:35px;height:35px;margin:22px auto 0;border-radius:50%;display:grid;place-items:center;background:#f5e4ed;color:#c17e9d;font-size:17px;box-shadow:0 5px 14px #a77b9e20}
+.promise-footer{position:relative;z-index:1;margin-top:34px;font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#9b829f}
+@media(max-width:600px){.closing{padding:80px 20px 90px}.closing:before{left:-10px;font-size:42px}.closing:after{right:-10px;font-size:42px}.closing .note{border-radius:22px}.promise-footer{font-size:9px;letter-spacing:.15em}}
+
+</style>
+</head>
+<body>
+<div class="welcome" id="welcome">
+  <div class="welcome-garden" aria-hidden="true">
+    <span class="butterfly b1">🦋</span><span class="butterfly b2">🦋</span>
+    <span class="petal p1">✿</span><span class="petal p2">✿</span><span class="petal p3">✿</span>
+    <span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span>
+  </div>
+  <div class="welcome-card">
+    <div class="welcome-kicker">A little surprise, made with love</div>
+    <div class="welcome-flower">🌷</div>
+    <h2>For my Shifa</h2>
+    <p>Some dreams are too beautiful to keep only in our hearts…</p>
+    <button class="open-gift" id="openGift" type="button">Open your little surprise ♥</button>
+    <div class="welcome-sign">A journey I dream of sharing with you</div>
+  </div>
+</div>
+<nav><a href="#dream">OUR DREAM</a><a href="#umrah">UMRAH</a><a href="#coffee">COFFEE</a><a href="#drive">LONG DRIVE</a><a href="#fun">FUN</a><a href="#beach">BEACH</a></nav>
+<header class="hero" id="dream"><div><div class="eyebrow">A little daydream for us</div><h1>Our Little<br><em>Forever</em></h1><p class="lead">A thousand tiny moments, a million duas, and one beautiful journey I can't wait to share with you.</p><a class="cta" href="#umrah">Take our little journey ✨</a><div class="scroll">SCROLL WITH ME ↓</div></div></header>
+<section class="intro"><div class="eyebrow">If I could plan our days</div><h2>It would look a little like this…</h2><p>Not a perfect movie. Just us, making the simplest moments unforgettable.</p></section>
+<section class="memory" id="umrah"><div class="art kaaba"><img src="https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=1400&q=85" alt="Pilgrims performing tawaf around the Kaaba in Masjid al-Haram"><small>Two hearts • One dua</small><a class="photo-credit" href="https://arabicpost.net/" target="_blank" rel="noopener">Photo: Arabic Post</a></div><div class="copy"><div class="number">01 — THE MOST BEAUTIFUL JOURNEY</div><h3>Umrah, together</h3><p>Walking side by side in the Haram, making dua with grateful hearts, praying for our families, and asking Allah to bless the life ahead of us.</p><p class="quote">May Allah invite us together, accept our duas, and keep our hearts close to Him. Ameen.</p></div></section>
+<section class="memory" id="coffee"><div class="art coffee"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=85" alt="Latte and pastry on a cosy café table"><small>Slow mornings • Sweet conversations</small><a class="photo-credit" href="https://www.monitorulcj.ro/" target="_blank" rel="noopener">Photo: Monitorul de Cluj</a></div><div class="copy"><div class="number">02 — OUR COFFEE DATE</div><h3>One coffee, endless talks</h3><p>Finding a cosy little café, ordering our favourites, sharing a dessert, laughing at silly things, and somehow talking for hours without noticing the time.</p><p class="quote">My favourite place will always be wherever I get to sit with you.</p></div></section>
+<section class="memory" id="drive"><div class="art drive"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=85" alt="Winding mountain road through a forest at sunset"><small>Open roads • Our playlist</small><a class="photo-credit" href="https://www.getyourguide.com/" target="_blank" rel="noopener">Photo: GetYourGuide</a></div><div class="copy"><div class="number">03 — THE LONG DRIVE</div><h3>No rush, just us</h3><p>A long drive with our favourite songs, beautiful views, little stops for snacks, spontaneous laughter, and conversations that make even the longest road feel short.</p><p class="quote">The destination is lovely, but the company is everything.</p></div></section>
+<section class="memory" id="fun"><div class="art fun"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=85" alt="Mountain hiking trail overlooking a green valley"><small>Mountain escapes • Little adventures</small><a class="photo-credit" href="https://www.cntraveler.com/" target="_blank" rel="noopener">Photo: Condé Nast Traveler</a></div><div class="copy"><div class="number">04 — ALL THE LITTLE FUN</div><h3>Little adventures in the mountains</h3><p>Mountain views, winding roads, fresh air, cosy little stops, taking pictures together, laughing over silly moments, and watching the sunset side by side.</p><p class="quote">I want the fun days, the quiet days, and every ordinary day in between.</p></div></section>
+<section class="memory" id="beach"><div class="art beach"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=85" alt="Golden sunset over a calm beach and ocean"><small>Golden sunsets • Waves • Just us</small><a class="photo-credit" href="https://unsplash.com/" target="_blank" rel="noopener">Photo: Unsplash</a></div><div class="copy"><div class="number">05 — OUR BEACH SUNSET</div><h3>Sunsets by the sea</h3><p>Walking together by the shore, feeling the cool breeze, listening to the waves, watching the sky turn golden, and staying until the sun disappears beyond the horizon.</p><p class="quote">A beautiful sunset, a peaceful sea, and you beside me — that's my kind of perfect evening.</p></div></section>
+<section class="closing" id="promise">
+  <div class="promise-heading">
+    <div class="eyebrow">A little promise, from my heart</div>
+    <div class="heading-flourish" aria-hidden="true">✧　♡　✧</div>
+    <h2>To my favourite person</h2>
+    <p class="promise-subtitle">For Shifa Seeham Khan</p>
+  </div>
+  <div class="note">
+    <div class="note-top" aria-hidden="true"><span>♡</span></div>
+    <p class="promise-opening">Shifa, InshaAllah, these beautiful moments are waiting for us.</p>
+    <p>I don't need every day to be extraordinary. I just want us to make ordinary days beautiful, support each other, keep laughing, keep making dua, and grow together.</p>
+    <div class="note-divider"><span>✦</span></div>
+    <p class="promise-highlight">I promise I'll work hard for us, for you, and for the beautiful future we dream of.</p>
+    <p>I want to see you succeed, celebrate your achievements, watch you reach every goal close to your heart, and stand beside you through every step. Your happiness and success will always matter to me.</p>
+    <div class="note-divider"><span>♡</span></div>
+    <p>InshaAllah, you are the princess of a beautiful world. You deserve all the love, respect, happiness, and little luxuries life has to offer.</p>
+    <p class="urdu-promise">Aapko mujh par poora haq hai — your wishes, your dreams, and your happiness will always matter to me.</p>
+    <div class="note-divider"><span>✦</span></div>
+    <p>InshaAllah, one day these won't be daydreams. They'll be our memories.</p>
+    <p class="promise-ending">Until then, here's to our beautiful beginning.</p>
+    <div class="heart-seal" aria-hidden="true">♥</div>
+  </div>
+  <div class="promise-footer">InshaAllah — our story is just beginning</div>
+</section>
+<footer>MADE WITH LOVE, AND A HEART FULL OF DUAS ✦</footer>
+
+<script>
+(function(){
+  const button = document.getElementById('openGift');
+  const welcome = document.getElementById('welcome');
+  if (button && welcome) {
+    button.addEventListener('click', function () {
+      welcome.classList.add('hide');
+      document.body.style.overflow = '';
+      setTimeout(function(){ welcome.remove(); }, 1000);
+    });
+  }
+})();
+</script>
+
+</body></html>
